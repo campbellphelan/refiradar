@@ -66,10 +66,10 @@
  {
   "deal": "CSAIL 2017-C8",
   "cik": "1708131",
-  "accession": "0001888524-26-019773",
-  "filed": "2026-10-28",
-  "base": "https://www.sec.gov/Archives/edgar/data/1708131/000188852426019773/",
-  "xml": "https://www.sec.gov/Archives/edgar/data/1708131/000188852426019773/exh_102.xml"
+  "accession": "0001888524-26-021493",
+  "filed": "2026-11-30",
+  "base": "https://www.sec.gov/Archives/edgar/data/1708131/000188852426021493/",
+  "xml": "https://www.sec.gov/Archives/edgar/data/1708131/000188852426021493/exh_102.xml"
  },
  {
   "deal": "WFCM 2017-C38",
@@ -82,10 +82,10 @@
  {
   "deal": "BANK 2017-BNK6",
   "cik": "1710261",
-  "accession": "0001888524-26-019753",
-  "filed": "2026-10-28",
-  "base": "https://www.sec.gov/Archives/edgar/data/1710261/000188852426019753/",
-  "xml": "https://www.sec.gov/Archives/edgar/data/1710261/000188852426019753/exh_102.xml"
+  "accession": "0001888524-26-021361",
+  "filed": "2026-11-30",
+  "base": "https://www.sec.gov/Archives/edgar/data/1710261/000188852426021361/",
+  "xml": "https://www.sec.gov/Archives/edgar/data/1710261/000188852426021361/exh_102.xml"
  },
  {
   "deal": "GSMS 2017-GS7",
@@ -114,9 +114,9 @@
  {
   "deal": "BANK 2017-BNK9",
   "cik": "1721373",
-  "accession": "0001888524-26-019624",
-  "filed": "2026-10-28",
-  "base": "https://www.sec.gov/Archives/edgar/data/1721373/000188852426019624/",
-  "xml": "https://www.sec.gov/Archives/edgar/data/1721373/000188852426019624/exh_102.xml"
+  "accession": "0001888524-26-021446",
+  "filed": "2026-11-30",
+  "base": "https://www.sec.gov/Archives/edgar/data/1721373/000188852426021446/",
+  "xml": "https://www.sec.gov/Archives/edgar/data/1721373/000188852426021446/exh_102.xml"
  }
 ]
