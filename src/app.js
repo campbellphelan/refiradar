@@ -334,7 +334,7 @@ function openLoan(id, keep) {
       if (!fe[key]) continue; bb.append(el('h4', null, h));
       if (Array.isArray(fe[key])) bb.append(el('ul', null, fe[key].map(x => el('li', null, x)))); else bb.append(el('p', null, fe[key]));
     }
-    bb.append(el('p', { class: 'note', style: 'margin-top:8px' }, 'Written by Claude from the SEC data and prospectus on Sep 23, 2026, and checked by Campbell. The rates quoted in the brief are from that day; the tables above use today’s rates.'));
+    bb.append(el('p', { class: 'note', style: 'margin-top:8px' }, 'Written by Claude from the SEC data and prospectus when the tool launched, and checked by Campbell. The rates quoted in the brief are from that day; the tables above use today’s rates.'));
     bc.append(bb);
   } else if (sample) {
     bc.append(el('p', { class: 'note', style: 'margin:0 0 4px' }, 'No saved brief for this loan. Claude can draft one from the numbers above. The sponsor isn’t in the servicer data, so the brief lists how to confirm it.'));
